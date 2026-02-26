@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinado — Diseño de Producto</title>
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .ui-showcase {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="../index.html" class="logo">
+      <img src="../assets/logo_vinado.webp" alt="Vinado Logo" class="nav-logo-img">
+      VINADO
+    </a>
+    <div class="nav-links">
+      <a href="identidad.html">Identidad</a>
+      <a href="territorio.html">Territorio</a>
+      <a href="style-guide.html">Visual</a>
+      <a href="voz.html">Verbal</a>
+      <a href="ia.html">Futuro</a>
+      <a href="comunicacion.html">Comunicación</a>
+      <a href="assets.html">Recursos</a>
+    </div>
+  </nav>
+
+  <header class="section section-dark" style="padding-top: 150px;">
+    <div class="container">
+      <span class="caps">Diseño de Interfaz</span>
+      <h1>Experiencia de Usuario</h1>
+      <p class="intro-text">La app no es una red social, es una herramienta de archivo íntimo. La UI refleja esa
+        serenidad.</p>
+    </div>
+  </header>
+
+  <section class="section section-ivory">
+    <div class="container">
+      <span class="caps">Patrones de UI</span>
+      <h2>Componentes con personalidad</h2>
+
+      <div class="ui-showcase">
+        <!-- Buttons -->
+        <div style="background:var(--cream); border-radius:20px; padding:32px; border:1px solid rgba(0,0,0,.04)">
+          <h4 style="font-size:13px; font-weight:700; margin-bottom:20px; color:var(--wine)">Botones</h4>
+          <div style="display:flex; flex-direction:column; gap:12px">
+            <div
+              style="background:var(--wine); color:#fff; padding:14px; border-radius:16px; text-align:center; font-weight:600; font-size:14px">
+              Canjear ahora</div>
+            <div
+              style="border:2px solid #e5e5e5; padding:12px; border-radius:12px; text-align:center; font-weight:600; font-size:14px; color:#666">
+              Cancelar</div>
+            <div
+              style="background:#f5f5f5; color:#666; padding:12px; border-radius:12px; text-align:center; font-weight:600; font-size:14px; display:flex; align-items:center; justify-content:center; gap:8px">
+              📍 Cómo llegar</div>
+          </div>
+        </div>
+
+        <!-- Cards -->
+        <div style="background:var(--cream); border-radius:20px; padding:32px; border:1px solid rgba(0,0,0,.04)">
+          <h4 style="font-size:13px; font-weight:700; margin-bottom:20px; color:var(--wine)">Cards</h4>
+          <div
+            style="background:#fff; border-radius:16px; padding:16px; box-shadow:0 1px 3px rgba(0,0,0,.06); border:1px solid rgba(0,0,0,.06)">
+            <div style="display:flex; align-items:center; gap:12px">
+              <div
+                style="width:40px; height:40px; background:var(--wine-pale); border-radius:12px; display:flex; align-items:center; justify-content:center">
+                🍷</div>
+              <div>
+                <div style="font-size:14px; font-weight:700">Copa de cortesía</div>
+                <div style="font-size:11px; color:#999">150 pts</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- States -->
+        <div style="background:var(--cream); border-radius:20px; padding:32px; border:1px solid rgba(0,0,0,.04)">
+          <h4 style="font-size:13px; font-weight:700; margin-bottom:20px; color:var(--wine)">Estados</h4>
+          <div style="display:flex; flex-direction:column; gap:10px">
+            <div
+              style="background:#E8F5EE; border:1px solid rgba(45,122,79,.2); padding:10px 14px; border-radius:10px; font-size:12px; color:var(--green); font-weight:600; display:flex; align-items:center; gap:8px">
+              ✓ Podés canjearlo</div>
+            <div
+              style="background:#FEF2F2; border:1px solid rgba(220,38,38,.1); padding:10px 14px; border-radius:10px; font-size:12px; color:#DC2626; font-weight:600; display:flex; align-items:center; gap:8px">
+              ✗ Código inválido</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container">
+      <span class="caps">Sistema de Fidelidad</span>
+      <h2 style="color: #fff;">Niveles de Memoria</h2>
+
+      <div class="grid-3" style="margin-top: 60px; gap: 24px;">
+        <div
+          style="background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.12); border-radius:24px; padding:40px 32px; text-align:center; color: #fff;">
+          <div style="font-size:48px; margin-bottom:16px">⚪</div>
+          <h4 style="font-size:20px; font-weight:700; margin-bottom:8px; color:#C0C0C0">Plata</h4>
+          <p style="font-size:32px; font-weight:800; margin-bottom:4px">0-499</p>
+          <p style="font-size:12px; color:rgba(255,255,255,.5);">puntos acumulados</p>
+        </div>
+        <div
+          style="background:rgba(212,175,55,.12); border:1px solid rgba(212,175,55,.25); border-radius:24px; padding:40px 32px; text-align:center; color: #fff; transform: scale(1.05);">
+          <div style="font-size:48px; margin-bottom:16px">🥇</div>
+          <h4 style="font-size:20px; font-weight:700; margin-bottom:8px; color:var(--gold)">Oro</h4>
+          <p style="font-size:32px; font-weight:800; margin-bottom:4px">500-1499</p>
+          <p style="font-size:12px; color:rgba(255,255,255,.5);">puntos acumulados</p>
+        </div>
+        <div
+          style="background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.15); border-radius:24px; padding:40px 32px; text-align:center; color: #fff;">
+          <div style="font-size:48px; margin-bottom:16px">💎</div>
+          <h4 style="font-size:20px; font-weight:700; margin-bottom:8px; color:#B9F2FF">Diamante</h4>
+          <p style="font-size:32px; font-weight:800; margin-bottom:4px">1500+</p>
+          <p style="font-size:12px; color:rgba(255,255,255,.5);">puntos acumulados</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logos">
+      <img src="../assets/logo_vinado.webp" alt="Vinado Logo" class="footer-logo-img">
+      <img src="../assets/logo_holocruxe.png" alt="Holocruxe Logo" class="footer-logo-img holocruxe-logo">
+    </div>
+    <div class="footer-logo">VINADO</div>
+    <p class="footer-copy">© 2026 HOLOCRUXE. REGISTRAR ES CONSERVAR.</p>
+  </footer>
+
+</body>
+
+</html>

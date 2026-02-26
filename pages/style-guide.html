@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinado — Sistema Visual</title>
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .color-swatch {
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, .06);
+      background: #fff;
+    }
+
+    .color-swatch .preview {
+      height: 140px;
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      padding: 16px;
+    }
+
+    .color-swatch .info {
+      padding: 16px;
+    }
+
+    .color-swatch .info h4 {
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .color-swatch .info p {
+      font-size: 12px;
+      color: #999;
+      font-family: monospace;
+    }
+
+    .color-role {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, .8);
+      background: rgba(0, 0, 0, .2);
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="../index.html" class="logo">
+      <img src="../assets/logo_vinado.webp" alt="Vinado Logo" class="nav-logo-img">
+      VINADO
+    </a>
+    <div class="nav-links">
+      <a href="identidad.html">Identidad</a>
+      <a href="territorio.html">Territorio</a>
+      <a href="style-guide.html" class="active">Visual</a>
+      <a href="voz.html">Verbal</a>
+      <a href="ia.html">Futuro</a>
+      <a href="comunicacion.html">Comunicación</a>
+      <a href="assets.html">Recursos</a>
+    </div>
+  </nav>
+
+  <header class="section section-dark" style="padding-top: 150px;">
+    <div class="container">
+      <span class="caps">Capítulo 03</span>
+      <h1>Sistema Visual</h1>
+      <p class="intro-text">Una paleta inspirada en la experiencia sensorial del vino: el borgoña del tinto, el dorado
+        del brindis y los neutros cálidos.</p>
+    </div>
+  </header>
+
+  <section class="section section-ivory">
+    <div class="container">
+      <span class="caps">Cromatismo Oficial</span>
+      <div class="grid-3" style="margin-top: 40px; gap: 24px;">
+        <div class="color-swatch">
+          <div class="preview" style="background: var(--wine);"><span class="color-role">Primario</span></div>
+          <div class="info">
+            <h4>Wine / Borgoña</h4>
+            <p>#722F37</p>
+          </div>
+        </div>
+        <div class="color-swatch">
+          <div class="preview" style="background: var(--gold);"><span class="color-role">Acento</span></div>
+          <div class="info">
+            <h4>Gold / Dorado</h4>
+            <p>#D4AF37</p>
+          </div>
+        </div>
+        <div class="color-swatch">
+          <div class="preview" style="background: var(--cream); border-bottom: 1px solid #eee;"><span class="color-role"
+              style="color: #666; background: rgba(0,0,0,0.05)">Fondo</span></div>
+          <div class="info">
+            <h4>Cream / Marfil</h4>
+            <p>#FAFAF8</p>
+          </div>
+        </div>
+        <div class="color-swatch">
+          <div class="preview" style="background: var(--charcoal);"><span class="color-role">Texto</span></div>
+          <div class="info">
+            <h4>Charcoal / Carbón</h4>
+            <p>#2D2D2D</p>
+          </div>
+        </div>
+        <div class="color-swatch">
+          <div class="preview" style="background: var(--green);"><span class="color-role">Éxito</span></div>
+          <div class="info">
+            <h4>Success Green</h4>
+            <p>#2D7A4F</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container grid-2">
+      <div>
+        <span class="caps">Tipografía</span>
+        <h2 class="serif" style="font-size: 64px; color: #fff;">DM Serif <br>Display</h2>
+        <p style="color: rgba(255,255,255,0.7)">Nuestra Serif oficial. Aporta la elegancia y la calidez del mundo del
+          vino. Se utiliza para titulares y frases de impacto.</p>
+      </div>
+      <div>
+        <span class="caps">Sans-serif</span>
+        <h2 style="font-family: var(--sans); font-weight: 600; color: #fff;">Inter</h2>
+        <p style="color: rgba(255,255,255,0.7)">Nuestra Sans limpia. Equilibra con claridad y modernidad para la lectura
+          funcional e interfaces.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logos">
+      <img src="../assets/logo_vinado.webp" alt="Vinado Logo" class="footer-logo-img">
+      <img src="../assets/logo_holocruxe.png" alt="Holocruxe Logo" class="footer-logo-img holocruxe-logo">
+    </div>
+    <div class="footer-logo">VINADO</div>
+    <p class="footer-copy">© 2026 HOLOCRUXE. REGISTRAR ES CONSERVAR.</p>
+  </footer>
+
+</body>
+
+</html>
